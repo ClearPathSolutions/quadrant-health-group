@@ -396,15 +396,6 @@
     "group": "Admissions & Client Care"
   },
   {
-    "slug": "john-jurman",
-    "name": "John Jurman",
-    "role": "Admissions Representative",
-    "credentials": "",
-    "bio": "",
-    "image": "/images/team/john-jurman.jpg",
-    "group": "Admissions & Client Care"
-  },
-  {
     "slug": "jay-ocampo",
     "name": "Jay Ocampo",
     "role": "Admissions Manager",
@@ -447,6 +438,15 @@
     "credentials": "",
     "bio": "",
     "image": "/images/team/jennifer-weisheit.jpg",
+    "group": "Admissions & Client Care"
+  },
+  {
+    "slug": "john-jurman",
+    "name": "John Jurman",
+    "role": "Admissions Representative",
+    "credentials": "",
+    "bio": "",
+    "image": "/images/team/john-jurman.jpg",
     "group": "Admissions & Client Care"
   },
   {
