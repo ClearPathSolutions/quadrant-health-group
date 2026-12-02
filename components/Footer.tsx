@@ -103,6 +103,23 @@ export default function Footer() {
               <span className="sr-only">YouTube</span>
             </a>
           </div>
+          {/* LegitScript certification seal — markup as issued by LegitScript.
+              Must stay a plain <img> hotlinked from static.legitscript.com. */}
+          <a
+            href="https://www.legitscript.com/websites/?checker_keywords=quadranthealthgroup.com"
+            target="_blank"
+            rel="noopener"
+            title="Verify LegitScript Approval for www.quadranthealthgroup.com"
+            style={{ display: "inline-block", marginTop: "1.5rem" }}
+          >
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src="https://static.legitscript.com/seals/45088871.png"
+              alt="Verify Approval for www.quadranthealthgroup.com"
+              width={73}
+              height={79}
+            />
+          </a>
         </div>
 
         <div className={styles.linkCols}>
