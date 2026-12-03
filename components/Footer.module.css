@@ -124,6 +124,12 @@
   margin-top: 2px;
 }
 
+/* Electronic communications & formal correspondence disclaimer */
+.correspondence {
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  padding-block: 1.75rem;
+}
+
 /* California licensing — must stay clear and conspicuous, so it uses the
    footer's body text colour rather than the dimmer disclaimer tone. */
 .licensing {

@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import Icon from "./Icon";
+import CorrespondenceDisclaimer from "./CorrespondenceDisclaimer";
 import { site, locations } from "@/lib/site";
 import styles from "./Footer.module.css";
 
@@ -157,6 +158,13 @@ export default function Footer() {
               </li>
             </ul>
           </div>
+        </div>
+      </div>
+
+      {/* Sits directly under the Contact column (info@ email / address). */}
+      <div className={styles.correspondence}>
+        <div className="container">
+          <CorrespondenceDisclaimer variant="compact" headingLevel={3} />
         </div>
       </div>
 

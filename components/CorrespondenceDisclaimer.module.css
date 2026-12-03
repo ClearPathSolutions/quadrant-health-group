@@ -1,0 +1,43 @@
+/* Footer: small print on the navy gradient. Uses the footer's body tone
+   (0.72 white) rather than the dimmer 0.5 disclaimer tone, so it stays
+   comfortably above 4.5:1 at this size. */
+.compact {
+  max-width: 110ch;
+}
+.compact .heading {
+  color: #fff;
+  font-size: 0.9rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  margin-bottom: 0.5rem;
+}
+.compact .text {
+  font-size: 0.82rem;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.72);
+}
+.compact .text + .text {
+  margin-top: 0.45rem;
+}
+
+/* Contact page: a deliberate, readable notice card. */
+.full {
+  background: var(--bg-soft);
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--blue);
+  border-radius: var(--r-md);
+  padding: clamp(1.25rem, 3vw, 1.75rem);
+}
+.full .heading {
+  font-size: 1.05rem;
+  color: var(--ink);
+  margin-bottom: 0.75rem;
+}
+.full .text {
+  font-size: 0.95rem;
+  line-height: 1.65;
+  color: var(--slate);
+}
+.full .text + .text {
+  margin-top: 0.7rem;
+}

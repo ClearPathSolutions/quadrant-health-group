@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Icon from "@/components/Icon";
 import PageHero from "@/components/PageHero";
 import LeadForm from "@/components/LeadForm";
+import CorrespondenceDisclaimer from "@/components/CorrespondenceDisclaimer";
 import { site, seo } from "@/lib/site";
 import c from "../content.module.css";
 import s from "../home.module.css";
@@ -83,6 +84,8 @@ export default function ContactPage() {
                 </div>
               </div>
             </div>
+
+            <CorrespondenceDisclaimer variant="full" headingLevel={3} className="mt-4" />
           </div>
 
           <div className={s.formSide}>
