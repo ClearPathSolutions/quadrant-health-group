@@ -1,7 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import Icon from "./Icon";
-import CorrespondenceDisclaimer from "./CorrespondenceDisclaimer";
+import { DISCLAIMER_HEADING, DISCLAIMER_HREF } from "./CorrespondenceDisclaimer";
 import { site, locations } from "@/lib/site";
 import styles from "./Footer.module.css";
 
@@ -157,14 +157,10 @@ export default function Footer() {
                 </span>
               </li>
             </ul>
+            <p className={styles.correspondenceNote}>
+              <Link href={DISCLAIMER_HREF}>{DISCLAIMER_HEADING}</Link>
+            </p>
           </div>
-        </div>
-      </div>
-
-      {/* Sits directly under the Contact column (info@ email / address). */}
-      <div className={styles.correspondence}>
-        <div className="container">
-          <CorrespondenceDisclaimer variant="compact" headingLevel={3} />
         </div>
       </div>
 

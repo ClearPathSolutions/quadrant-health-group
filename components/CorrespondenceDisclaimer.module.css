@@ -1,23 +1,7 @@
-/* Footer: small print on the navy gradient. Uses the footer's body tone
-   (0.72 white) rather than the dimmer 0.5 disclaimer tone, so it stays
-   comfortably above 4.5:1 at this size. */
-.compact {
-  max-width: 110ch;
-}
-.compact .heading {
-  color: #fff;
-  font-size: 0.9rem;
-  font-weight: 700;
-  letter-spacing: 0.02em;
-  margin-bottom: 0.5rem;
-}
-.compact .text {
-  font-size: 0.82rem;
-  line-height: 1.6;
-  color: rgba(255, 255, 255, 0.72);
-}
-.compact .text + .text {
-  margin-top: 0.45rem;
+/* Terms of Service section: keep the heading clear of the sticky header
+   when the footer link jumps here. */
+.legalHeading {
+  scroll-margin-top: 96px;
 }
 
 /* Contact page: a deliberate, readable notice card. */

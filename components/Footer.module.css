@@ -124,10 +124,20 @@
   margin-top: 2px;
 }
 
-/* Electronic communications & formal correspondence disclaimer */
-.correspondence {
-  border-top: 1px solid rgba(255, 255, 255, 0.1);
-  padding-block: 1.75rem;
+/* Link to the correspondence disclaimer in the Terms of Service — fine print
+   under the Contact column. */
+.correspondenceNote {
+  margin-top: 1.1rem;
+  font-size: 0.82rem;
+  line-height: 1.5;
+}
+.linkCol .correspondenceNote a {
+  font-size: inherit;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.linkCol .correspondenceNote a:hover {
+  padding-left: 0;
 }
 
 /* California licensing — must stay clear and conspicuous, so it uses the

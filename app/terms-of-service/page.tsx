@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import PageHero from "@/components/PageHero";
+import CorrespondenceDisclaimer from "@/components/CorrespondenceDisclaimer";
 import { seo } from "@/lib/site";
 import c from "../content.module.css";
 
@@ -75,6 +76,8 @@ export default function TermsOfServicePage() {
             <p>THE QUADRANT HEALTH GROUP ENTITIES’ MAXIMUM AGGREGATE LIABILITY TO YOU FOR LOSSES OR DAMAGES THAT YOU SUFFER IN CONNECTION WITH THIS WEBSITE OR THESE TERMS IS LIMITED TO THE GREATER OF (i) THE AMOUNT PAID, IF ANY, BY YOU TO THE QUADRANT HEALTH GROUP ENTITIES IN CONNECTION WITH THIS WEBSITE IN THE 12 MONTHS PRIOR TO THE ACTION GIVING RISE TO LIABILITY, OR (ii) $100.</p>
             <p>THE QUADRANT HEALTH GROUP ENTITIES DISCLAIM LIABILITY FOR ANY (i) INDIRECT, SPECIAL, INCIDENTAL, PUNITIVE, EXEMPLARY, RELIANCE, OR CONSEQUENTIAL DAMAGES, (ii) LOSS OF PROFITS, (iii) BUSINESS INTERRUPTION, (iv) REPUTATIONAL HARM, OR (v) LOSS OF INFORMATION OR DATA, ARISING FROM YOUR USE OF THIS WEBSITE.</p>
             <p>THESE TERMS GOVERN YOUR USE OF THIS WEBSITE ONLY. THEY DO NOT LIMIT ANY RIGHTS OR REMEDIES YOU HAVE IN CONNECTION WITH TREATMENT OR OTHER SERVICES YOU RECEIVE FROM QUADRANT HEALTH GROUP, WHICH ARE GOVERNED BY APPLICABLE LAW AND ANY AGREEMENTS YOU ENTER INTO AT ADMISSION.</p>
+
+            <CorrespondenceDisclaimer variant="legal" headingLevel={2} />
 
             <h2>Governing Law and Venue</h2>
             <p>The laws of the State of Florida will govern these terms, as well as any claim, cause of action or dispute that might arise between you and Quadrant Health Group relating to this website (a “Claim”), without regard to conflict of law provisions. FOR ANY CLAIM BROUGHT BY EITHER PARTY, YOU AGREE TO SUBMIT AND CONSENT TO THE PERSONAL AND EXCLUSIVE JURISDICTION IN, AND THE EXCLUSIVE VENUE OF, THE STATE AND FEDERAL COURTS LOCATED WITHIN THE STATE OF FLORIDA.</p>
