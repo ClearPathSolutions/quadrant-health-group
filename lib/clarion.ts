@@ -52,6 +52,8 @@ type ClarionFeedPost = {
   cover_image_alt?: string | null;
   author_name?: string;
   published_at: string;
+  /** SEO fields; `title` is the blog writer's meta_title. */
+  seo_meta?: { title?: string | null; description?: string | null } | null;
   // Sent by the single-post endpoint (the feed currently omits them).
   medically_reviewed_by?: string | null;
   medically_reviewed_by_credentials?: string | null;
@@ -70,6 +72,7 @@ function feedToPost(p: ClarionFeedPost): Post & { source: "clarion" } {
   return {
     slug: p.slug,
     title: p.title,
+    seoTitle: p.seo_meta?.title?.trim() || undefined,
     // Normalize to the YYYY-MM-DD prefix the native posts use.
     date: (p.published_at || "").slice(0, 10),
     excerpt: p.excerpt || "",

@@ -17,7 +17,7 @@ import {
   reviewerLink,
 } from "@/lib/content";
 import { finaliseBodyHtml, getClarionPost, getClarionPosts, summariseHtml } from "@/lib/clarion";
-import { site, seo, fitTitle, bareTitle } from "@/lib/site";
+import { site, seo, blogPostTitle } from "@/lib/site";
 import { articleSchema, breadcrumbSchema } from "@/lib/schema";
 import a from "../article.module.css";
 
@@ -47,11 +47,13 @@ export async function generateMetadata({
     // F-07 — several headlines already end in the brand, so it is stripped and
     // re-added by the template only when the whole title fits in 70 characters
     // (which also stops <title> from repeating the H1 word for word).
-    title: fitTitle(post.title),
+    // SEO title (Clarion meta_title / local seoTitle) else the H1; brand only
+    // within 60 chars (ClickUp 1dfjb8tm5yn). Same string for og:title.
+    title: { absolute: blogPostTitle(post.title, post.seoTitle) },
     description: description || undefined,
     ...seo({
       path: `/blog/${post.slug}`,
-      title: bareTitle(post.title),
+      title: blogPostTitle(post.title, post.seoTitle),
       description,
       type: "article",
       images: post.image ? [post.image] : undefined,
