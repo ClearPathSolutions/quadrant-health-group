@@ -51,6 +51,19 @@ const MAX_TITLE = 70;
 const BRAND_SUFFIX = ` | ${site.name}`;
 const TRAILING_BRAND = new RegExp(`\\s*[|\\-–—]\\s*${site.name}\\s*$`, "i");
 
+/** Longest blog-post <title> we aim for (ClickUp 1dfjb8tm5yn). */
+export const BLOG_TITLE_MAX = 60;
+
+/**
+ * Finished <title> for a blog post (also og:title): the SEO title when set, else
+ * the H1, brand stripped, then " | Quadrant Health Group" only if the result
+ * stays within 60 chars. Never truncated, never "…". Use as an absolute title.
+ */
+export function blogPostTitle(h1: string, seoTitle?: string | null): string {
+  const bare = bareTitle(seoTitle?.trim() || h1);
+  return bare.length + BRAND_SUFFIX.length <= BLOG_TITLE_MAX ? bare + BRAND_SUFFIX : bare;
+}
+
 /** A title with any trailing "- Quadrant Health Group" / "| …" removed. */
 export function bareTitle(raw: string): string {
   return raw.trim().replace(TRAILING_BRAND, "").trim() || site.name;

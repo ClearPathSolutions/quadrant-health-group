@@ -94,6 +94,8 @@ export function teamByGroup(): { group: string; members: TeamMember[] }[] {
 export type Post = {
   slug: string;
   title: string;
+  /** SEO <title>, separate from the H1 (`title`): Clarion's meta_title, or set on a local post. Max 60 chars. */
+  seoTitle?: string;
   date: string;
   excerpt: string;
   image: string | null;
