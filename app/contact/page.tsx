@@ -84,8 +84,6 @@ export default function ContactPage() {
                 </div>
               </div>
             </div>
-
-            <CorrespondenceDisclaimer variant="full" headingLevel={3} className="mt-4" />
           </div>
 
           <div className={s.formSide}>
@@ -95,6 +93,10 @@ export default function ContactPage() {
             </div>
             <LeadForm formName="contact" />
           </div>
+        </div>
+
+        <div className="container" style={{ marginTop: "clamp(2.5rem, 5vw, 4rem)" }}>
+          <CorrespondenceDisclaimer variant="full" headingLevel={3} />
         </div>
       </section>
     </>
