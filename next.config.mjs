@@ -90,6 +90,8 @@ const redirectMap = [
   { source: "/team/bethany-hamilton", destination: "/about/meet-the-team/", statusCode: 301 },
   { source: "/team/amanda-daniels", destination: "/about/meet-the-team/", statusCode: 301 },
   { source: "/team/jennifer-penny", destination: "/about/meet-the-team/", statusCode: 301 },
+  { source: "/team/anthony-rasicci", destination: "/about/meet-the-team/", statusCode: 301 },
+  { source: "/team/zachary-walter", destination: "/about/meet-the-team/", statusCode: 301 },
 
   // SEO 86e3ptqxw — old WordPress URLs that still 404 after the rebuild (Wayback CDX 2025+,
   // tested against www on 2026-10-26). Six more staff profiles from the same CR-04 set, so
