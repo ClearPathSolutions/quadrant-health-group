@@ -315,15 +315,6 @@
     "group": "Business Development"
   },
   {
-    "slug": "brenden-chew",
-    "name": "Brenden Chew",
-    "role": "Executive Director of Admissions",
-    "credentials": "",
-    "bio": "Brenden Chew serves as Executive Director of Admissions, bringing over a decade of experience in behavioral health, addiction treatment, and healthcare operations. Throughout his career, he has held leadership roles in admissions and operations, developing expertise in team leadership, staff development, admissions strategy, and regulatory compliance.\nBrenden is passionate about building strong teams, streamlining admissions processes, and ensuring individuals and families receive the guidance and support they need when seeking treatment. His leadership is grounded in operational excellence, collaboration, and a commitment to connecting people with appropriate care.",
-    "image": "/images/team/brenden-chew.jpg",
-    "group": "Admissions & Client Care"
-  },
-  {
     "slug": "robert-spady",
     "name": "Robert Spady",
     "role": "Director of Admissions",
@@ -369,15 +360,6 @@
     "group": "Admissions & Client Care"
   },
   {
-    "slug": "bryan-hellmers",
-    "name": "Bryan Hellmers",
-    "role": "Admissions Training Manager",
-    "credentials": "",
-    "bio": "Originally from Los Angeles, Bryan Hellmers spent time in New Jersey before settling in South Florida in 1996. With experience in behavioral healthcare dating back to 2010, Bryan brings a diverse background in mental health, substance use treatment, and Applied Behavior Analysis (ABA) therapy. His personal experiences and the challenges his family has faced have shaped his passion for helping others and making a meaningful difference in their lives.\nAs Admissions Training Manager at Quadrant Health Group, Bryan brings this passion and experience to his role. Outside of work, he enjoys spending time with his children, exploring nature, and listening to music.",
-    "image": "/images/team/bryan-hellmers.jpg",
-    "group": "Admissions & Client Care"
-  },
-  {
     "slug": "jay-ocampo",
     "name": "Jay Ocampo",
     "role": "Admissions Manager",
@@ -393,6 +375,15 @@
     "credentials": "",
     "bio": "Robbie Wheeles serves as an Admissions Manager at Quadrant Health Group, where he leads the evening admissions team with compassion, understanding, and a deeply personal connection to the work. With three years at Quadrant and experience across multiple roles in the behavioral health field, Robbie brings both professional knowledge and lived experience in recovery to his position.\nHaving experienced treatment himself, Robbie understands that the path to recovery is rarely a straight line. After several attempts at treatment and years of struggling with addiction, he ultimately found lasting recovery and a renewed sense of purpose. From the moment he completed his final treatment program, he knew he wanted to dedicate his life to helping others and their families find that same hope.\nAt Quadrant, Robbie leads a team committed to meeting people with empathy during some of the most difficult moments of their lives. Whether speaking with an individual struggling with addiction or a family member searching for help for a loved one, his focus is on listening, sharing hope, removing barriers, and developing a plan that connects each person with the care they need.\nFor Robbie, admissions is much more than a job. It is an opportunity to show people that there is light at the end of the tunnel and to help them take the first step toward rebuilding their lives.",
     "image": "/images/team/robbie-wheeles.jpg",
+    "group": "Admissions & Client Care"
+  },
+  {
+    "slug": "bryan-hellmers",
+    "name": "Bryan Hellmers",
+    "role": "Admissions Coordinator",
+    "credentials": "",
+    "bio": "Originally from Los Angeles, Bryan Hellmers spent time in New Jersey before settling in South Florida in 1996. With experience in behavioral healthcare dating back to 2010, Bryan brings a diverse background in mental health, substance use treatment, and Applied Behavior Analysis (ABA) therapy. His personal experiences and the challenges his family has faced have shaped his passion for helping others and making a meaningful difference in their lives.\nAs Admissions Coordinator at Quadrant Health Group, Bryan brings this passion and experience to his role. Outside of work, he enjoys spending time with his children, exploring nature, and listening to music.",
+    "image": "/images/team/bryan-hellmers.jpg",
     "group": "Admissions & Client Care"
   },
   {
